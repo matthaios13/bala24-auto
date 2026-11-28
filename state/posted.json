@@ -58,7 +58,8 @@
     "2119707796929401280",
     "2038674365819269424",
     "2119686119227007149",
-    "2083100175715725681"
+    "2083100175715725681",
+    "2119340006880006311"
   ],
   "log": [
     {
@@ -910,6 +911,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgSUAsYFue1/",
       "story": "https://www.instagram.com/stories/bala24gr/4040380271926015689",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-28 20:00",
+      "source_id": "2119340006880006311",
+      "source_title": "@stusfootyflash: Today marks 31 years since Bury’s Tony Rigby scored one of the best goals you’ve never seen.  A free-kick masterclass in",
+      "title": "⚽ Η μαestra του Ρίγκμπι με τη Μπέρι στο Κύπελλο Coca-Cola #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/oYTrTxhpv-0",
+      "yt_id": "oYTrTxhpv-0",
+      "yt_uploaded": "2026-11-28T18:00:21.257426+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgS2VJptU10/",
+      "story": "https://www.instagram.com/stories/bala24gr/4040530993301609662",
       "errors": []
     }
   ]
