@@ -61,7 +61,8 @@
     "2083100175715725681",
     "2119340006880006311",
     "2120063389858770953",
-    "2119985898284576810"
+    "2119985898284576810",
+    "2120037739802320979"
   ],
   "log": [
     {
@@ -955,6 +956,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgU57cjx8BN/",
       "story": "https://www.instagram.com/stories/bala24gr/4041110343861712533",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-29 20:00",
+      "source_id": "2120037739802320979",
+      "source_title": "@eurofootcom: 🇪🇸🧱 25 years ago today: Carles Puyol scored his first ever La Liga goal! ❤️💙  Before joining Barcelona, he actually play",
+      "title": "⚽ Το πρώτο γκολ του Κάρλες Πουγιόλ στη Λα Λίγκα πριν 25 χρόνια #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/T4hW9AvF2hg",
+      "yt_id": "T4hW9AvF2hg",
+      "yt_uploaded": "2026-11-29T18:00:22.846351+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgVbO1ss20n/",
+      "story": "https://www.instagram.com/stories/bala24gr/4041256505160009226",
       "errors": []
     }
   ]
