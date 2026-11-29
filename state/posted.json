@@ -60,7 +60,8 @@
     "2119686119227007149",
     "2083100175715725681",
     "2119340006880006311",
-    "2120063389858770953"
+    "2120063389858770953",
+    "2119985898284576810"
   ],
   "log": [
     {
@@ -937,9 +938,23 @@
       "youtube": "https://youtube.com/shorts/WshT4mQL-SY",
       "yt_id": "WshT4mQL-SY",
       "yt_uploaded": "2026-11-29T09:00:26.121791+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgUdV1DgBUe/",
       "story": "https://www.instagram.com/stories/bala24gr/4040984173518385774",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-29 15:00",
+      "source_id": "2119985898284576810",
+      "source_title": "@futnostalgico: Na falta ensaiada, Aguilera tocou de calcanhar e Branco soltou a bomba no ângulo. 💣  Foi o gol da vitória do Genoa por 2",
+      "title": "💣 Η βολέ του Μπράνκο για τη νίκη της Γένοα το 1990 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/A1s13WrgNwY",
+      "yt_id": "A1s13WrgNwY",
+      "yt_uploaded": "2026-11-29T13:10:14.998020+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgU57cjx8BN/",
+      "story": "https://www.instagram.com/stories/bala24gr/4041110343861712533",
       "errors": []
     }
   ]
