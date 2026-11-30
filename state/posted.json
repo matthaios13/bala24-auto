@@ -62,7 +62,8 @@
     "2119340006880006311",
     "2120063389858770953",
     "2119985898284576810",
-    "2120037739802320979"
+    "2120037739802320979",
+    "2119856621119561738"
   ],
   "log": [
     {
@@ -970,6 +971,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgVbO1ss20n/",
       "story": "https://www.instagram.com/stories/bala24gr/4041256505160009226",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-30 11:00",
+      "source_id": "2119856621119561738",
+      "source_title": "@00sFootb4ll: One of the most legendary Nike ads ever ✔️⚽  https://t.co/uZebY9YhwH",
+      "title": "🔥 Μια από τις πιο θρυλικές διαφημίσεις της Nike #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/4TYkZmNAQYc",
+      "yt_id": "4TYkZmNAQYc",
+      "yt_uploaded": "2026-11-30T09:00:30.164171+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgXCJfPhQD-/",
+      "story": "https://www.instagram.com/stories/bala24gr/4041709217726696971",
       "errors": []
     }
   ]
