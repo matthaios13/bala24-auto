@@ -64,7 +64,8 @@
     "2119985898284576810",
     "2120037739802320979",
     "2119856621119561738",
-    "2119346113324986440"
+    "2119346113324986440",
+    "2119512277271658795"
   ],
   "log": [
     {
@@ -998,9 +999,23 @@
       "youtube": "https://youtube.com/shorts/AChw3x10M3o",
       "yt_id": "AChw3x10M3o",
       "yt_uploaded": "2026-11-30T13:00:20.668992+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgXdoetzxXh/",
       "story": "https://www.instagram.com/stories/bala24gr/4041830040149115774",
+      "errors": []
+    },
+    {
+      "slot": "2026-11-30 20:00",
+      "source_id": "2119512277271658795",
+      "source_title": "@PremiershipYrs: A short story from February 2000.  First, Leeds' Darren Huckerby nicks the ball from Middlesbrough defender Gianluca Fes",
+      "title": "⚽ Η φάση που ο Φέστα έριξε τον Χάκερμπι στη Λιντς #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/abF8VXwA0A8",
+      "yt_id": "abF8VXwA0A8",
+      "yt_uploaded": "2026-11-30T18:00:27.359665+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgX_74HOtBD/",
+      "story": "https://www.instagram.com/stories/bala24gr/4041980723664948852",
       "errors": []
     }
   ]
