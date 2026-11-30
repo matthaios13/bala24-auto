@@ -63,7 +63,8 @@
     "2120063389858770953",
     "2119985898284576810",
     "2120037739802320979",
-    "2119856621119561738"
+    "2119856621119561738",
+    "2119346113324986440"
   ],
   "log": [
     {
@@ -982,9 +983,24 @@
       "youtube": "https://youtube.com/shorts/4TYkZmNAQYc",
       "yt_id": "4TYkZmNAQYc",
       "yt_uploaded": "2026-11-30T09:00:30.164171+00:00",
-      "yt_state": "pending",
+      "yt_state": "held",
       "instagram": "https://www.instagram.com/reel/DgXCJfPhQD-/",
       "story": "https://www.instagram.com/stories/bala24gr/4041709217726696971",
+      "errors": [],
+      "yt_reason": "μπλοκάρισμα σε χώρες: {'blocked': ['AD', 'AE', 'AF', 'AG', 'AI', 'AL', 'AM', 'AO', 'AQ', 'AR', 'AS', 'AT', 'AU', 'AW', 'AX', 'AZ', 'BA', 'BB', 'BD', 'BE', 'BF', 'BG', 'BH', 'BI', 'BJ', 'BL', 'BM', 'BN', 'BO', 'BQ', 'BR', 'BS', 'BT', 'BV', 'BW', 'BY', 'BZ', 'CA', 'CC', 'CD', 'CF', 'CG', 'CH', 'CI', 'CK', 'CL', 'CM', 'CN', 'CO', 'CR', 'CU', 'CV', 'CW', 'CX', 'CY', 'CZ', 'DE', 'DJ', 'DK', 'DM', 'DO', 'DZ', 'EC', 'EE', 'EG', 'EH', 'ER', 'ES', 'ET', 'FI', 'FJ', 'FK', 'FM', 'FO', 'FR', 'GA', 'GB', 'GD', 'GE', 'GF', 'GG', 'GH', 'GI', 'GL', 'GM', 'GN', 'GP', 'GQ', 'GR', 'GS', 'GT', 'GU', 'GW', 'GY', 'HK', 'HM', 'HN', 'HR', 'HT', 'HU', 'ID', 'IE', 'IL', 'IM', 'IN', 'IO', 'IQ', 'IR', 'IS', 'IT', 'JE', 'JM', 'JO', 'JP', 'KE', 'KG', 'KH', 'KI', 'KM', 'KN', 'KP', 'KR', 'KW', 'KY', 'KZ', 'LA', 'LB', 'LC', 'LI', 'LK', 'LR', 'LS', 'LT', 'LU', 'LV', 'LY', 'MA', 'MC', 'MD', 'ME', 'MF', 'MG', 'MH', 'MK', 'ML', 'MM', 'MN', 'MO', 'MP', 'MQ', 'MR', 'MS', 'MT', 'MU', 'MV', 'MW', 'MX', 'MY', 'MZ', 'NA', 'NC', 'NE', 'NF', 'NG', 'NI', 'NL', 'NO', 'NP', 'NR', 'NU', 'NZ', 'OM', 'PA', 'PE', 'PF', 'PG', 'PH', 'PK', 'PL', 'PM', 'PN', 'PR', 'PS', 'PT', 'PW', 'PY', 'QA', 'RE', 'RO', 'RS', 'RU', 'RW', 'SA', 'SB', 'SC', 'SD', 'SE', 'SG', 'SH', 'SI', 'SJ', 'SK', 'SL', 'SM', 'SN', 'SO', 'SR', 'SS', 'ST', 'SV', 'SX', 'SY', 'SZ', 'TC', 'TD', 'TF', 'TG', 'TH', 'TJ', 'TK', 'TL', 'TM', 'TN', 'TO', 'TR', 'TT', 'TV', 'TW', 'TZ', 'UA', 'UG', 'UM', 'US', 'UY', 'UZ', 'VA', 'VC', 'VE', 'VG', 'VI', 'VN', 'VU', 'WF', 'WS', 'YE', 'YT', 'ZA', 'ZM', 'ZW']}"
+    },
+    {
+      "slot": "2026-11-30 15:00",
+      "source_id": "2119346113324986440",
+      "source_title": "@Cantona_Collars: Here is @Paulmcgrath5 reflecting on Alex Ferguson's first game in charge of Manchester United, 40 years ago today.  Big ",
+      "title": "🔥 Ο Πωλ Μαγκράθ για το πρώτο ματς του Φέργκιουσον #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/AChw3x10M3o",
+      "yt_id": "AChw3x10M3o",
+      "yt_uploaded": "2026-11-30T13:00:20.668992+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgXdoetzxXh/",
+      "story": "https://www.instagram.com/stories/bala24gr/4041830040149115774",
       "errors": []
     }
   ]
