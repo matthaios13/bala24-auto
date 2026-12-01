@@ -65,7 +65,8 @@
     "2120037739802320979",
     "2119856621119561738",
     "2119346113324986440",
-    "2119512277271658795"
+    "2119512277271658795",
+    "2117257307264581763"
   ],
   "log": [
     {
@@ -1016,6 +1017,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgX_74HOtBD/",
       "story": "https://www.instagram.com/stories/bala24gr/4041980723664948852",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 11:00",
+      "source_id": "2117257307264581763",
+      "source_title": "@3Retro_Football: The only time that #Rangers and #Hibernian have met before in the Scottish League Cup final was back in 1993. Roll the t",
+      "title": "🏆 Ρέιντζερς - Χιμπέρνιαν: Ο μοναδικός τελικός τους στο Κύπελλο Σκωτίας… #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/2YEtL9f-FBo",
+      "yt_id": "2YEtL9f-FBo",
+      "yt_uploaded": "2026-12-01T09:00:25.934691+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgZm_DdJO3g/",
+      "story": "https://www.instagram.com/stories/bala24gr/4042434230581897889",
       "errors": []
     }
   ]
