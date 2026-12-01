@@ -67,7 +67,8 @@
     "2119346113324986440",
     "2119512277271658795",
     "2117257307264581763",
-    "2110461454067318883"
+    "2110461454067318883",
+    "2117943685576802697"
   ],
   "log": [
     {
@@ -1043,9 +1044,23 @@
       "youtube": "https://youtube.com/shorts/7VAVpiM5DyQ",
       "yt_id": "7VAVpiM5DyQ",
       "yt_uploaded": "2026-12-01T13:12:30.523162+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgaDxythWZG/",
       "story": "https://www.instagram.com/stories/bala24gr/4042560568286260503",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-01 20:00",
+      "source_id": "2117943685576802697",
+      "source_title": "@90sFootballUK1: I still remember watching it. What a game over 2 legs it was. Away fans from both clubs banned from attending. Many Leed",
+      "title": "⚽ Λίντς - Ρέιντζερς: Τι παιχνίδι ήταν αυτό; #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/QywbzCx0-SI",
+      "yt_id": "QywbzCx0-SI",
+      "yt_uploaded": "2026-12-01T18:00:29.871446+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgakvZyRYY5/",
+      "story": "https://www.instagram.com/stories/bala24gr/4042705665842893297",
       "errors": []
     }
   ]
