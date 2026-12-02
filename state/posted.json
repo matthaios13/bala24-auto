@@ -69,7 +69,8 @@
     "2117257307264581763",
     "2110461454067318883",
     "2117943685576802697",
-    "2065812565729439932"
+    "2065812565729439932",
+    "1641329771979108353"
   ],
   "log": [
     {
@@ -1073,9 +1074,23 @@
       "youtube": "https://youtube.com/shorts/4bf9p1vQw88",
       "yt_id": "4bf9p1vQw88",
       "yt_uploaded": "2026-12-02T09:00:36.121619+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgcLvkxB_ST/",
       "story": "https://www.instagram.com/stories/bala24gr/4043158633448438943",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 15:00",
+      "source_id": "1641329771979108353",
+      "source_title": "@1980sHeaven: On this day 40 years ago Charlie Nicholas’ reputation continued to grow, as he marked his debut for Scotland against Swi",
+      "title": "⚽ Το γκολ του Τσάρλι Νικόλας με τη Σκωτία πριν 40 χρόνια #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/FMjopmwM524",
+      "yt_id": "FMjopmwM524",
+      "yt_uploaded": "2026-12-02T13:00:27.316096+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgcnPZNBjs5/",
+      "story": "https://www.instagram.com/stories/bala24gr/4043279466318185790",
       "errors": []
     }
   ]
