@@ -68,7 +68,8 @@
     "2119512277271658795",
     "2117257307264581763",
     "2110461454067318883",
-    "2117943685576802697"
+    "2117943685576802697",
+    "2065812565729439932"
   ],
   "log": [
     {
@@ -1061,6 +1062,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgakvZyRYY5/",
       "story": "https://www.instagram.com/stories/bala24gr/4042705665842893297",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 11:00",
+      "source_id": "2065812565729439932",
+      "source_title": "@FootballArchive: World Cup ‘78: Clive Thomas’ infamous final whistle. https://t.co/8cf1vB4Ssj",
+      "title": "🏆 Η περίφημη σφυρίδα του Θόμας στο Μουντιάλ του '78 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/4bf9p1vQw88",
+      "yt_id": "4bf9p1vQw88",
+      "yt_uploaded": "2026-12-02T09:00:36.121619+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgcLvkxB_ST/",
+      "story": "https://www.instagram.com/stories/bala24gr/4043158633448438943",
       "errors": []
     }
   ]
