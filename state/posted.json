@@ -70,7 +70,8 @@
     "2110461454067318883",
     "2117943685576802697",
     "2065812565729439932",
-    "1641329771979108353"
+    "1641329771979108353",
+    "2119531840767758406"
   ],
   "log": [
     {
@@ -1088,9 +1089,23 @@
       "youtube": "https://youtube.com/shorts/FMjopmwM524",
       "yt_id": "FMjopmwM524",
       "yt_uploaded": "2026-12-02T13:00:27.316096+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgcnPZNBjs5/",
       "story": "https://www.instagram.com/stories/bala24gr/4043279466318185790",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-02 20:00",
+      "source_id": "2119531840767758406",
+      "source_title": "@1968Tv: ITV League Cup Football (Network Highlights) January 1972 League Cup Semi Final 2nd Replay  Stoke City 3-2 West Ham Comm",
+      "title": "🏆 Ημιτελικός Κυπέλλου 1972: Στόουκ Σίτι 3-2 Γουέστ Χαμ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/BFCjGWHU81E",
+      "yt_id": "BFCjGWHU81E",
+      "yt_uploaded": "2026-12-02T18:00:33.857108+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgdJiZ3tQxE/",
+      "story": "https://www.instagram.com/stories/bala24gr/4043430402032967129",
       "errors": []
     }
   ]
