@@ -73,7 +73,8 @@
     "1641329771979108353",
     "2119531840767758406",
     "2117236531895410871",
-    "2083704926148997458"
+    "2083704926148997458",
+    "2119738638150124017"
   ],
   "log": [
     {
@@ -1133,9 +1134,23 @@
       "youtube": "https://youtube.com/shorts/NdV0eqYS5Ps",
       "yt_id": "NdV0eqYS5Ps",
       "yt_uploaded": "2026-12-03T13:00:29.524264+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgfL_mth4em/",
       "story": "https://www.instagram.com/stories/bala24gr/4044004915599336622",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 20:00",
+      "source_id": "2119738638150124017",
+      "source_title": "@retrofootballnw: 90s moment  March 1996.   @nufc v @ManUtd in a top of the table clash.  One goal from Eric Cantona settled it for #MUFC.",
+      "title": "⚽ Το γκολ του Καντονά κόντρα στη Νιούκαστλ το 1996 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/c9YV9JUgSKc",
+      "yt_id": "c9YV9JUgSKc",
+      "yt_uploaded": "2026-12-03T18:00:30.561399+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgfuU45zUjS/",
+      "story": "https://www.instagram.com/stories/bala24gr/4044155405335858149",
       "errors": []
     }
   ]
