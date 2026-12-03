@@ -72,7 +72,8 @@
     "2065812565729439932",
     "1641329771979108353",
     "2119531840767758406",
-    "2117236531895410871"
+    "2117236531895410871",
+    "2083704926148997458"
   ],
   "log": [
     {
@@ -1121,6 +1122,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgewhV1MJ4H/",
       "story": "https://www.instagram.com/stories/bala24gr/4043883465164432688",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-03 15:00",
+      "source_id": "2083704926148997458",
+      "source_title": "@retro_calcio: 💙💙 ROBERTO BAGGIO 💙 🇮🇹 The Ballon d’Or headed to Italy for the third time in four years as Baggio lit up the most compet",
+      "title": "🏆 Ο Ρομπέρτο Μπάτζιο και η τρίτη Βόλνταρ στην Ιταλία #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/NdV0eqYS5Ps",
+      "yt_id": "NdV0eqYS5Ps",
+      "yt_uploaded": "2026-12-03T13:00:29.524264+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgfL_mth4em/",
+      "story": "https://www.instagram.com/stories/bala24gr/4044004915599336622",
       "errors": []
     }
   ]
