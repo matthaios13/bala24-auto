@@ -74,7 +74,8 @@
     "2119531840767758406",
     "2117236531895410871",
     "2083704926148997458",
-    "2119738638150124017"
+    "2119738638150124017",
+    "2038598869219787088"
   ],
   "log": [
     {
@@ -1151,6 +1152,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgfuU45zUjS/",
       "story": "https://www.instagram.com/stories/bala24gr/4044155405335858149",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-04 11:00",
+      "source_id": "2038598869219787088",
+      "source_title": "@90sPlayers: Gheorghe Hagi 😍 https://t.co/dybQhx93X3",
+      "title": "⚽ Ο Γκεόργκε Χατζή σε απόλυτη απόδοση #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/BWL9XnCq4sQ",
+      "yt_id": "BWL9XnCq4sQ",
+      "yt_uploaded": "2026-12-04T09:00:23.109445+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DghVT4gxrkJ/",
+      "story": "https://www.instagram.com/stories/bala24gr/4044608176266872749",
       "errors": []
     }
   ]
