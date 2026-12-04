@@ -76,7 +76,8 @@
     "2083704926148997458",
     "2119738638150124017",
     "2038598869219787088",
-    "2118970395890274647"
+    "2118970395890274647",
+    "2119852525163528540"
   ],
   "log": [
     {
@@ -1182,6 +1183,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dghxjl1O2LU/",
       "story": "https://www.instagram.com/stories/bala24gr/4044732414202147350",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-04 20:00",
+      "source_id": "2119852525163528540",
+      "source_title": "@90sfootball: Claudio Reyna vs Parma, 1999. https://t.co/T18Orv2HQQ",
+      "title": "⚽ Η εμφάνιση του Ρέινα απέναντι στην Πάρμα το 1999 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ClKqMVAoo4g",
+      "yt_id": "ClKqMVAoo4g",
+      "yt_uploaded": "2026-12-04T18:02:04.821100+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgiTV4iRhXF/",
+      "story": "https://www.instagram.com/stories/bala24gr/4044880979875824211",
       "errors": []
     }
   ]
