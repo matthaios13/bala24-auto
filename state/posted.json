@@ -79,7 +79,8 @@
     "2118970395890274647",
     "2119852525163528540",
     "2119576359236247944",
-    "2119973321932787961"
+    "2119973321932787961",
+    "2120018617689588124"
   ],
   "log": [
     {
@@ -1227,6 +1228,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgkWhIhqkZi/",
       "story": "https://www.instagram.com/stories/bala24gr/4045457896623194389",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 20:00",
+      "source_id": "2120018617689588124",
+      "source_title": "@eurofootcom: 🇵🇹🥇 In 2019, João Félix became the youngest ever player to score a hat-trick in the UEFA Europa League. He was 19-years-",
+      "title": "🎂 Χρόνια πολλά στον Ζοάο Φέλιξ! 27 σήμερα #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/GgFiUeYrqRQ",
+      "yt_id": "GgFiUeYrqRQ",
+      "yt_uploaded": "2026-12-05T18:00:24.392011+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgk35vYPJ-H/",
+      "story": "https://www.instagram.com/stories/bala24gr/4045604666636260116",
       "errors": []
     }
   ]
