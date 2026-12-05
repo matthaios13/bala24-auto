@@ -78,7 +78,8 @@
     "2038598869219787088",
     "2118970395890274647",
     "2119852525163528540",
-    "2119576359236247944"
+    "2119576359236247944",
+    "2119973321932787961"
   ],
   "log": [
     {
@@ -1209,9 +1210,23 @@
       "youtube": "https://youtube.com/shorts/Owt9I2DFLfs",
       "yt_id": "Owt9I2DFLfs",
       "yt_uploaded": "2026-12-05T09:00:24.252384+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgj6GuNMgut/",
       "story": "https://www.instagram.com/stories/bala24gr/4045333057292087622",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 15:00",
+      "source_id": "2119973321932787961",
+      "source_title": "@futnostalgico: Uma pancada da intermediária, no ângulo. Assim saiu o gol 100 de Paulo Baier na era dos pontos corridos. 🎯  Foi pelo Fur",
+      "title": "🎯 Το 100ο γκολ του Μπαγιέρ με τον Φουρακάν απέναντι στη Κρισιούμα #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Q0Riy7hVdfE",
+      "yt_id": "Q0Riy7hVdfE",
+      "yt_uploaded": "2026-12-05T13:08:38.034486+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgkWhIhqkZi/",
+      "story": "https://www.instagram.com/stories/bala24gr/4045457896623194389",
       "errors": []
     }
   ]
