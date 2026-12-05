@@ -77,7 +77,8 @@
     "2119738638150124017",
     "2038598869219787088",
     "2118970395890274647",
-    "2119852525163528540"
+    "2119852525163528540",
+    "2119576359236247944"
   ],
   "log": [
     {
@@ -1197,6 +1198,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgiTV4iRhXF/",
       "story": "https://www.instagram.com/stories/bala24gr/4044880979875824211",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-05 11:00",
+      "source_id": "2119576359236247944",
+      "source_title": "@FootyTimeless: 🔙 Zinedine Zidane vs Brazil (2006) 🇫🇷🇧🇷 https://t.co/S6J9WL0Vd3",
+      "title": "🔥 Ζιντάν απέναντι στη Βραζιλία το 2006 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Owt9I2DFLfs",
+      "yt_id": "Owt9I2DFLfs",
+      "yt_uploaded": "2026-12-05T09:00:24.252384+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgj6GuNMgut/",
+      "story": "https://www.instagram.com/stories/bala24gr/4045333057292087622",
       "errors": []
     }
   ]
