@@ -80,7 +80,8 @@
     "2119852525163528540",
     "2119576359236247944",
     "2119973321932787961",
-    "2120018617689588124"
+    "2120018617689588124",
+    "2119835017874379014"
   ],
   "log": [
     {
@@ -1242,6 +1243,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgk35vYPJ-H/",
       "story": "https://www.instagram.com/stories/bala24gr/4045604666636260116",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-06 11:00",
+      "source_id": "2119835017874379014",
+      "source_title": "@00sFootb4ll: Zlatan with a total Zlatanesque goal vs Italy, EURO 2004 🔝  https://t.co/2ZXqBkWnSE",
+      "title": "🔥 Το «ζλατανικό» γκολ του Ιμπραΐμοβιτς κόντρα στην Ιταλία στο EURO 2004 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/phiqMg5ZKY8",
+      "yt_id": "phiqMg5ZKY8",
+      "yt_uploaded": "2026-12-06T09:00:18.009323+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgme45YysZw/",
+      "story": "https://www.instagram.com/stories/bala24gr/4046057533752939598",
       "errors": []
     }
   ]
