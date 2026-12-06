@@ -81,7 +81,8 @@
     "2119576359236247944",
     "2119973321932787961",
     "2120018617689588124",
-    "2119835017874379014"
+    "2119835017874379014",
+    "2118979302377103401"
   ],
   "log": [
     {
@@ -1254,9 +1255,23 @@
       "youtube": "https://youtube.com/shorts/phiqMg5ZKY8",
       "yt_id": "phiqMg5ZKY8",
       "yt_uploaded": "2026-12-06T09:00:18.009323+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgme45YysZw/",
       "story": "https://www.instagram.com/stories/bala24gr/4046057533752939598",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-06 15:00",
+      "source_id": "2118979302377103401",
+      "source_title": "@Cantona_Collars: #OTD 🗓️ 7th of November 1993:  With 52 minutes on the clock United were 2-0 down in the #ManchesterDerby.   Goals from C",
+      "title": "👊 Η ιστορική ανατροπή της Μάντσεστερ Γιουνάιτεντ το 1993 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/qOw7PfMxYYk",
+      "yt_id": "qOw7PfMxYYk",
+      "yt_uploaded": "2026-12-06T13:12:52.016878+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgm7zChODiY/",
+      "story": "https://www.instagram.com/stories/bala24gr/4046184893141409931",
       "errors": []
     }
   ]
