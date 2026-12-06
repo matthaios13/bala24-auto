@@ -82,7 +82,8 @@
     "2119973321932787961",
     "2120018617689588124",
     "2119835017874379014",
-    "2118979302377103401"
+    "2118979302377103401",
+    "1907457818292015555"
   ],
   "log": [
     {
@@ -1272,6 +1273,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgm7zChODiY/",
       "story": "https://www.instagram.com/stories/bala24gr/4046184893141409931",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-06 20:00",
+      "source_id": "1907457818292015555",
+      "source_title": "@retro_plus: Buen gol del brasileño Assunçao en el Manuel Ruiz de Lopera ⚽️ Real Betis 1-1 Athletic Club 📅 4-10-2003 https://t.co/5lc",
+      "title": "⚽️ Το γκολ του Ασούνσαο κόντρα στην Αθλέτικ το 2003 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/sXf_UkgcbGw",
+      "yt_id": "sXf_UkgcbGw",
+      "yt_uploaded": "2026-12-06T18:00:30.367415+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgncttKSxgm/",
+      "story": "https://www.instagram.com/stories/bala24gr/4046329579366753273",
       "errors": []
     }
   ]
