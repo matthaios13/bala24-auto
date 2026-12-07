@@ -84,7 +84,8 @@
     "2119835017874379014",
     "2118979302377103401",
     "1907457818292015555",
-    "2118965172286996610"
+    "2118965172286996610",
+    "2115764310899396717"
   ],
   "log": [
     {
@@ -1300,9 +1301,23 @@
       "youtube": "https://youtube.com/shorts/wTMa_6Pxg-0",
       "yt_id": "wTMa_6Pxg-0",
       "yt_uploaded": "2026-12-07T09:00:28.227210+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgpDwplCZhb/",
       "story": "https://www.instagram.com/stories/bala24gr/4046782803470558175",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 15:00",
+      "source_id": "2115764310899396717",
+      "source_title": "@3Retro_Football: The last time that #Everton and #NewcastleUnited  met in the #LeagueCup it was a six goal thriller which needed spot kic",
+      "title": "🔥 Έβερτον - Νιούκαστλ: 6 γκολ και πέναλτι στο Κύπελλο #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/RCTG8Z0yYf0",
+      "yt_id": "RCTG8Z0yYf0",
+      "yt_uploaded": "2026-12-07T13:00:32.348759+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgpfLlwhGRg/",
+      "story": "https://www.instagram.com/stories/bala24gr/4046903556957676581",
       "errors": []
     }
   ]
