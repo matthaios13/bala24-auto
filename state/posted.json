@@ -85,7 +85,8 @@
     "2118979302377103401",
     "1907457818292015555",
     "2118965172286996610",
-    "2115764310899396717"
+    "2115764310899396717",
+    "2110261285640397310"
   ],
   "log": [
     {
@@ -1315,9 +1316,23 @@
       "youtube": "https://youtube.com/shorts/RCTG8Z0yYf0",
       "yt_id": "RCTG8Z0yYf0",
       "yt_uploaded": "2026-12-07T13:00:32.348759+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgpfLlwhGRg/",
       "story": "https://www.instagram.com/stories/bala24gr/4046903556957676581",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-07 20:00",
+      "source_id": "2110261285640397310",
+      "source_title": "@TFHBs: https://t.co/oJ02nYS5Mo",
+      "title": "⚽  #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/OkWWQDtdCMA",
+      "yt_id": "OkWWQDtdCMA",
+      "yt_uploaded": "2026-12-07T18:00:37.194255+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgqBlgtBwI-/",
+      "story": "https://www.instagram.com/stories/bala24gr/4047054492384266603",
       "errors": []
     }
   ]
