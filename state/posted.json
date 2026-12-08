@@ -86,7 +86,8 @@
     "1907457818292015555",
     "2118965172286996610",
     "2115764310899396717",
-    "2110261285640397310"
+    "2110261285640397310",
+    "1247171940932034563"
   ],
   "log": [
     {
@@ -1333,6 +1334,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgqBlgtBwI-/",
       "story": "https://www.instagram.com/stories/bala24gr/4047054492384266603",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-08 11:00",
+      "source_id": "1247171940932034563",
+      "source_title": "@worldcupmemor: FIFA World Cup 2002 🇰🇷🇯🇵  @FIFAWorldCup   🇮🇹 1 • 2 🇭🇷 @FIGC  @HNS_CFF   ✔️ Group Stage 📆 June. 8th 2002 📍 Kashima 🇯🇵 🏟 K",
+      "title": "⚽ Η Κροατία νίκησε την Ιταλία με 2-1 στο Μουντιάλ 2002 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/_ZKC0m9MGaM",
+      "yt_id": "_ZKC0m9MGaM",
+      "yt_uploaded": "2026-12-08T09:00:30.318314+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgrogc4BH6O/",
+      "story": "https://www.instagram.com/stories/bala24gr/4047507345899873817",
       "errors": []
     }
   ]
