@@ -88,7 +88,8 @@
     "2115764310899396717",
     "2110261285640397310",
     "1247171940932034563",
-    "2117024490203107371"
+    "2117024490203107371",
+    "1639882739531894786"
   ],
   "log": [
     {
@@ -1360,9 +1361,23 @@
       "youtube": "https://youtube.com/shorts/vJ3IEpF2ypY",
       "yt_id": "vJ3IEpF2ypY",
       "yt_uploaded": "2026-12-08T13:00:28.607400+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgsEEu1xJbd/",
       "story": "https://www.instagram.com/stories/bala24gr/4047628901835802990",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-08 20:00",
+      "source_id": "1639882739531894786",
+      "source_title": "@1980sHeaven: On this day 40 years ago Liverpool beat Manchester United 2-1 in the League Cup final.  Ahead of his retirement at the e",
+      "title": "🏆 Ο Παϊσλι σηκώνει το Κύπελλο Αγγλίας πριν αποχωρήσει #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Wepg9XIjJ8I",
+      "yt_id": "Wepg9XIjJ8I",
+      "yt_uploaded": "2026-12-08T18:00:21.518738+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgsmXkpBXcX/",
+      "story": "https://www.instagram.com/stories/bala24gr/4047779653614139804",
       "errors": []
     }
   ]
