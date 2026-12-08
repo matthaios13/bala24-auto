@@ -87,7 +87,8 @@
     "2118965172286996610",
     "2115764310899396717",
     "2110261285640397310",
-    "1247171940932034563"
+    "1247171940932034563",
+    "2117024490203107371"
   ],
   "log": [
     {
@@ -1345,9 +1346,23 @@
       "youtube": "https://youtube.com/shorts/_ZKC0m9MGaM",
       "yt_id": "_ZKC0m9MGaM",
       "yt_uploaded": "2026-12-08T09:00:30.318314+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgrogc4BH6O/",
       "story": "https://www.instagram.com/stories/bala24gr/4047507345899873817",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-08 15:00",
+      "source_id": "2117024490203107371",
+      "source_title": "@90sFootballUK1: Just a 90’s football tackle no big deal… 😂#LUFC #Leeds #LeedsUnited",
+      "title": "🔥 Ένα φάουλ που θυμίζει δεκαετία του '90 στη Λιντς #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/vJ3IEpF2ypY",
+      "yt_id": "vJ3IEpF2ypY",
+      "yt_uploaded": "2026-12-08T13:00:28.607400+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgsEEu1xJbd/",
+      "story": "https://www.instagram.com/stories/bala24gr/4047628901835802990",
       "errors": []
     }
   ]
