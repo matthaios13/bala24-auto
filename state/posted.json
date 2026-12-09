@@ -89,7 +89,8 @@
     "2110261285640397310",
     "1247171940932034563",
     "2117024490203107371",
-    "1639882739531894786"
+    "1639882739531894786",
+    "2119522284277023052"
   ],
   "log": [
     {
@@ -1378,6 +1379,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgsmXkpBXcX/",
       "story": "https://www.instagram.com/stories/bala24gr/4047779653614139804",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 11:00",
+      "source_id": "2119522284277023052",
+      "source_title": "@1968Tv: Granada TV ‘Football’ New Year’s Day 1972 Liverpool 0-2 Leeds United  Commentator Gerald Sinstadt  #LFC #LUFC #MOT https",
+      "title": "📺 Λίβερπουλ 0-2 Λιντς: Η αναμέτρηση του 1972 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/goF6lb2fs_Q",
+      "yt_id": "goF6lb2fs_Q",
+      "yt_uploaded": "2026-12-09T09:00:31.344003+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DguNTNeppCl/",
+      "story": "https://www.instagram.com/stories/bala24gr/4048232138876021462",
       "errors": []
     }
   ]
