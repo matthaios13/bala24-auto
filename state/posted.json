@@ -90,7 +90,8 @@
     "1247171940932034563",
     "2117024490203107371",
     "1639882739531894786",
-    "2119522284277023052"
+    "2119522284277023052",
+    "2116511756197748907"
   ],
   "log": [
     {
@@ -1390,9 +1391,23 @@
       "youtube": "https://youtube.com/shorts/goF6lb2fs_Q",
       "yt_id": "goF6lb2fs_Q",
       "yt_uploaded": "2026-12-09T09:00:31.344003+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DguNTNeppCl/",
       "story": "https://www.instagram.com/stories/bala24gr/4048232138876021462",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-09 15:00",
+      "source_id": "2116511756197748907",
+      "source_title": "@golsdcopa: França vs México, 2010. https://t.co/imHrO19Vg3",
+      "title": "⚽ Γαλλία - Μεξικό: Η αναμέτρηση στο Μουντιάλ 2010 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/gzT46uOq5UI",
+      "yt_id": "gzT46uOq5UI",
+      "yt_uploaded": "2026-12-09T13:00:42.315806+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dguo43hO0Pw/",
+      "story": "https://www.instagram.com/stories/bala24gr/4048353550953925293",
       "errors": []
     }
   ]
