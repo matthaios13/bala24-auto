@@ -94,7 +94,8 @@
     "2116511756197748907",
     "2083624798463099075",
     "2118594479615852834",
-    "1991412551159279650"
+    "1991412551159279650",
+    "2038553718661283955"
   ],
   "log": [
     {
@@ -1451,9 +1452,23 @@
       "youtube": "https://youtube.com/shorts/3lbG_qlhAgc",
       "yt_id": "3lbG_qlhAgc",
       "yt_uploaded": "2026-12-10T13:00:36.290731+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgxNkQFxrgF/",
       "story": "https://www.instagram.com/stories/bala24gr/4049077924089180266",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-10 20:00",
+      "source_id": "2038553718661283955",
+      "source_title": "@90sPlayers: The best goal in the history of the Champions League https://t.co/WzYupt1xJY",
+      "title": "🏆 Το γκολ που ξεπερνάει όλα τα υπόλοιπα στην ιστορία του Τσάμπιονς Λιγκ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3bfQMa7SKIo",
+      "yt_id": "3bfQMa7SKIo",
+      "yt_uploaded": "2026-12-10T18:00:24.529185+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgxv4UXSjjq/",
+      "story": "https://www.instagram.com/stories/bala24gr/4049228475458940175",
       "errors": []
     }
   ]
