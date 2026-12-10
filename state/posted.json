@@ -93,7 +93,8 @@
     "2119522284277023052",
     "2116511756197748907",
     "2083624798463099075",
-    "2118594479615852834"
+    "2118594479615852834",
+    "1991412551159279650"
   ],
   "log": [
     {
@@ -1436,9 +1437,23 @@
       "youtube": "https://youtube.com/shorts/4aRkdwttqzQ",
       "yt_id": "4aRkdwttqzQ",
       "yt_uploaded": "2026-12-10T09:00:33.144036+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgwyGfCo5Ml/",
       "story": "https://www.instagram.com/stories/bala24gr/4048956728443452479",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-10 15:00",
+      "source_id": "1991412551159279650",
+      "source_title": "@Crap90sFootball: One for the scrapbook.  #CreweAlex #Rovers #Crap90sFootball   https://t.co/0BNdZDHuwH",
+      "title": "🔥 Μια στιγμή για τα βιβλία από το Κρού Αλέξ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3lbG_qlhAgc",
+      "yt_id": "3lbG_qlhAgc",
+      "yt_uploaded": "2026-12-10T13:00:36.290731+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgxNkQFxrgF/",
+      "story": "https://www.instagram.com/stories/bala24gr/4049077924089180266",
       "errors": []
     }
   ]
