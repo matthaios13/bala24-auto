@@ -95,7 +95,8 @@
     "2083624798463099075",
     "2118594479615852834",
     "1991412551159279650",
-    "2038553718661283955"
+    "2038553718661283955",
+    "2118597457684873443"
   ],
   "log": [
     {
@@ -1469,6 +1470,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dgxv4UXSjjq/",
       "story": "https://www.instagram.com/stories/bala24gr/4049228475458940175",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 11:00",
+      "source_id": "2118597457684873443",
+      "source_title": "@80s90sfootball: #OnThisDay in 1991  Liverpool v Auxerre UEFA Cup   After losing 2-0 in France, Liverpool needed to score three, keep a c",
+      "title": "⚽ Η Λίβερπουλ κόντρα στην Ωσέρ στο Κύπελλο UEFA το 1991 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/yavTNWvXrCU",
+      "yt_id": "yavTNWvXrCU",
+      "yt_uploaded": "2026-12-11T09:00:30.503192+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DgzW4qMBxcu/",
+      "story": "https://www.instagram.com/stories/bala24gr/4049681763948441192",
       "errors": []
     }
   ]
