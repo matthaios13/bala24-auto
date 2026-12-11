@@ -96,7 +96,8 @@
     "2118594479615852834",
     "1991412551159279650",
     "2038553718661283955",
-    "2118597457684873443"
+    "2118597457684873443",
+    "2049121713091215728"
   ],
   "log": [
     {
@@ -1481,9 +1482,23 @@
       "youtube": "https://youtube.com/shorts/yavTNWvXrCU",
       "yt_id": "yavTNWvXrCU",
       "yt_uploaded": "2026-12-11T09:00:30.503192+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DgzW4qMBxcu/",
       "story": "https://www.instagram.com/stories/bala24gr/4049681763948441192",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-11 15:00",
+      "source_id": "2049121713091215728",
+      "source_title": "@FACupWembley: OTD in 1951 #NUFC",
+      "title": "🔥 Η Νιούκαστλ στο Wembley το 1951 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/H7QSwEpAnwQ",
+      "yt_id": "H7QSwEpAnwQ",
+      "yt_uploaded": "2026-12-11T13:11:03.075090+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dgzzj8Su6vH/",
+      "story": "https://www.instagram.com/stories/bala24gr/4049807836858089800",
       "errors": []
     }
   ]
