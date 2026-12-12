@@ -99,7 +99,8 @@
     "2118597457684873443",
     "2049121713091215728",
     "2118976907832103293",
-    "2119822332017496373"
+    "2119822332017496373",
+    "2119378280625381628"
   ],
   "log": [
     {
@@ -1527,9 +1528,23 @@
       "youtube": "https://youtube.com/shorts/iYMVIVtzaPA",
       "yt_id": "iYMVIVtzaPA",
       "yt_uploaded": "2026-12-12T09:00:27.854768+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg17wUeorbK/",
       "story": "https://www.instagram.com/stories/bala24gr/4050406764304280872",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 15:00",
+      "source_id": "2119378280625381628",
+      "source_title": "@FootyTimeless: Kaká. Rossoneri legend. 🥹❤️ https://t.co/RTT5omCsfV",
+      "title": "🥹 Ο Κακά, ο θρύλος της Μίλαν #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/3Bnrtx-BuVM",
+      "yt_id": "3Bnrtx-BuVM",
+      "yt_uploaded": "2026-12-12T13:00:24.108056+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg2XIxfxKWd/",
+      "story": "https://www.instagram.com/stories/bala24gr/4050527171159367033",
       "errors": []
     }
   ]
