@@ -98,7 +98,8 @@
     "2038553718661283955",
     "2118597457684873443",
     "2049121713091215728",
-    "2118976907832103293"
+    "2118976907832103293",
+    "2119822332017496373"
   ],
   "log": [
     {
@@ -1515,6 +1516,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg0UukeMw5J/",
       "story": "https://www.instagram.com/stories/bala24gr/4049953564410396639",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-12 11:00",
+      "source_id": "2119822332017496373",
+      "source_title": "@90sfootball: This Zidane goal was brilliant! https://t.co/3kKSwQL4hH",
+      "title": "🔥 Το εξαιρετικό γκολ του Ζιντάν! #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/iYMVIVtzaPA",
+      "yt_id": "iYMVIVtzaPA",
+      "yt_uploaded": "2026-12-12T09:00:27.854768+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg17wUeorbK/",
+      "story": "https://www.instagram.com/stories/bala24gr/4050406764304280872",
       "errors": []
     }
   ]
