@@ -103,7 +103,8 @@
     "2119378280625381628",
     "2119958226292621400",
     "2120009302249484572",
-    "2119834536343224830"
+    "2119834536343224830",
+    "1907386863087751396"
   ],
   "log": [
     {
@@ -1589,9 +1590,23 @@
       "youtube": "https://youtube.com/shorts/-kpPTKuhFF0",
       "yt_id": "-kpPTKuhFF0",
       "yt_uploaded": "2026-12-13T13:00:30.074105+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg478stoVEx/",
       "story": "https://www.instagram.com/stories/bala24gr/4051252447975798429",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-13 20:00",
+      "source_id": "1907386863087751396",
+      "source_title": "@retro_plus: Qué bueno era Mostovoi. Él inicia la jugada y la remata. Aquel Celta eliminó de la UEFA al Liverpool de Owen, Carragher,",
+      "title": "🔥 Η φάση του Μοστόβοι που έβγαλε τη Λίβερπουλ από την UEFA #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/xTUwSfYYBB8",
+      "yt_id": "xTUwSfYYBB8",
+      "yt_uploaded": "2026-12-13T18:05:40.565789+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg5e3iAvFTx/",
+      "story": "https://www.instagram.com/stories/bala24gr/4051405498887780159",
       "errors": []
     }
   ]
