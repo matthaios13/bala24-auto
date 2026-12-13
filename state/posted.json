@@ -102,7 +102,8 @@
     "2119822332017496373",
     "2119378280625381628",
     "2119958226292621400",
-    "2120009302249484572"
+    "2120009302249484572",
+    "2119834536343224830"
   ],
   "log": [
     {
@@ -1574,9 +1575,23 @@
       "youtube": "https://youtube.com/shorts/UmLvcgMAv2E",
       "yt_id": "UmLvcgMAv2E",
       "yt_uploaded": "2026-12-13T09:00:24.478215+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg4gkIhRDq9/",
       "story": "https://www.instagram.com/stories/bala24gr/4051131588714883473",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-13 15:00",
+      "source_id": "2119834536343224830",
+      "source_title": "@00sFootb4ll: Real Madrid vs Bayer Leverkusen, UCL final 2002. Remember?  https://t.co/TwAHj5TGmp",
+      "title": "⚽ Ρεάλ Μαδρίτης - Μπάγερ Λεβερκούζεν, Τελικός 2002. Το θυμάστε; #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/-kpPTKuhFF0",
+      "yt_id": "-kpPTKuhFF0",
+      "yt_uploaded": "2026-12-13T13:00:30.074105+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg478stoVEx/",
+      "story": "https://www.instagram.com/stories/bala24gr/4051252447975798429",
       "errors": []
     }
   ]
