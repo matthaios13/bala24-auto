@@ -106,7 +106,8 @@
     "2119834536343224830",
     "1907386863087751396",
     "2118425134730027160",
-    "2115459729535467755"
+    "2115459729535467755",
+    "1246106005529911297"
   ],
   "log": [
     {
@@ -1634,9 +1635,23 @@
       "youtube": "https://youtube.com/shorts/09-trnrJTC8",
       "yt_id": "09-trnrJTC8",
       "yt_uploaded": "2026-12-14T13:00:24.589247+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7gzpZhXGo/",
       "story": "https://www.instagram.com/stories/bala24gr/4051977073089371513",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 20:00",
+      "source_id": "1246106005529911297",
+      "source_title": "@worldcupmemor: FIFA World Cup 1998🇫🇷 @FIFAWorldCup   🇧🇷 3 • 2 🇩🇰 @CBF_Futebol  @DBUfodbold   ✔️ Quarter-finals 📆 July. 3rd 1998 📍 Nante",
+      "title": "🏆 Βραζιλία 3-2 Δανία: Η πρόκριση στο 1/4 του Μουντιάλ '98 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/vMyTu-Gu780",
+      "yt_id": "vMyTu-Gu780",
+      "yt_uploaded": "2026-12-14T18:00:21.497718+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg8DEusQdDJ/",
+      "story": "https://www.instagram.com/stories/bala24gr/4052127780216412330",
       "errors": []
     }
   ]
