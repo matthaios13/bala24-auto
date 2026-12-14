@@ -105,7 +105,8 @@
     "2120009302249484572",
     "2119834536343224830",
     "1907386863087751396",
-    "2118425134730027160"
+    "2118425134730027160",
+    "2115459729535467755"
   ],
   "log": [
     {
@@ -1619,9 +1620,23 @@
       "youtube": "https://youtube.com/shorts/wR1JdaJPHMo",
       "yt_id": "wR1JdaJPHMo",
       "yt_uploaded": "2026-12-14T09:00:26.946656+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg7FRJvhzHC/",
       "story": "https://www.instagram.com/stories/bala24gr/4051856263591100222",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 15:00",
+      "source_id": "2115459729535467755",
+      "source_title": "@3Retro_Football: RETRO REWIND 26 years ago, Anfield hosted #LeagueCup action between #Liverpool and #Chelsea which needed extra-time to s",
+      "title": "🏆 Λίβερπουλ - Τσέλσι: Η αναμέτρηση που κρίθηκε στις παρατάσεις #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/09-trnrJTC8",
+      "yt_id": "09-trnrJTC8",
+      "yt_uploaded": "2026-12-14T13:00:24.589247+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg7gzpZhXGo/",
+      "story": "https://www.instagram.com/stories/bala24gr/4051977073089371513",
       "errors": []
     }
   ]
