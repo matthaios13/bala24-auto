@@ -104,7 +104,8 @@
     "2119958226292621400",
     "2120009302249484572",
     "2119834536343224830",
-    "1907386863087751396"
+    "1907386863087751396",
+    "2118425134730027160"
   ],
   "log": [
     {
@@ -1607,6 +1608,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg5e3iAvFTx/",
       "story": "https://www.instagram.com/stories/bala24gr/4051405498887780159",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-14 11:00",
+      "source_id": "2118425134730027160",
+      "source_title": "@PremiershipYrs: Thirty years ago this week.  Juninho arrives on Teesside, as reported on Match of the Day. An unforgettable day at the R",
+      "title": "🇧🇷 Ο Τζουνίνιο στην Μπέρνλι πριν 30 χρόνια #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/wR1JdaJPHMo",
+      "yt_id": "wR1JdaJPHMo",
+      "yt_uploaded": "2026-12-14T09:00:26.946656+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg7FRJvhzHC/",
+      "story": "https://www.instagram.com/stories/bala24gr/4051856263591100222",
       "errors": []
     }
   ]
