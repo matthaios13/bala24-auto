@@ -108,7 +108,8 @@
     "2118425134730027160",
     "2115459729535467755",
     "1246106005529911297",
-    "1639539876998643713"
+    "1639539876998643713",
+    "2119503027065217185"
   ],
   "log": [
     {
@@ -1664,9 +1665,23 @@
       "youtube": "https://youtube.com/shorts/WUeBdv7zN5w",
       "yt_id": "WUeBdv7zN5w",
       "yt_uploaded": "2026-12-15T09:00:23.739539+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg9qDddB9Ho/",
       "story": "https://www.instagram.com/stories/bala24gr/4052580685549258706",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 15:00",
+      "source_id": "2119503027065217185",
+      "source_title": "@1968Tv: BBC Match Of The Day December 1971 Southampton 3-3 West Ham Commentator Barry Davies  #SaintsFC #WHUFC https://t.co/tByn",
+      "title": "⚽️ Αξιομνημόνευτος αγώνας ΜΠΣΣ: Σαουθάμπτον – Γουέστ Χαμ 3-3 (Δεκ 1971) #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/2RdL0xjFfsY",
+      "yt_id": "2RdL0xjFfsY",
+      "yt_uploaded": "2026-12-15T13:00:33.642414+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg-FimjhjJq/",
+      "story": "https://www.instagram.com/stories/bala24gr/4052701892644493117",
       "errors": []
     }
   ]
