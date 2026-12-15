@@ -109,7 +109,8 @@
     "2115459729535467755",
     "1246106005529911297",
     "1639539876998643713",
-    "2119503027065217185"
+    "2119503027065217185",
+    "2116155363976499225"
   ],
   "log": [
     {
@@ -1679,9 +1680,23 @@
       "youtube": "https://youtube.com/shorts/2RdL0xjFfsY",
       "yt_id": "2RdL0xjFfsY",
       "yt_uploaded": "2026-12-15T13:00:33.642414+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg-FimjhjJq/",
       "story": "https://www.instagram.com/stories/bala24gr/4052701892644493117",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 20:00",
+      "source_id": "2116155363976499225",
+      "source_title": "@golsdcopa: Brasil vs França, 1958. https://t.co/ZCqe1dGuJY",
+      "title": "⚽ Η αναμέτρηση Βραζιλίας και Γαλλίας στο Μουντιάλ του 1958 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/5niNkiy6N2k",
+      "yt_id": "5niNkiy6N2k",
+      "yt_uploaded": "2026-12-15T18:00:24.680117+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg-n2y8M7Vl/",
+      "story": "https://www.instagram.com/stories/bala24gr/4052852514566429233",
       "errors": []
     }
   ]
