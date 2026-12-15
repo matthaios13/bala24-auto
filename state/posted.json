@@ -107,7 +107,8 @@
     "1907386863087751396",
     "2118425134730027160",
     "2115459729535467755",
-    "1246106005529911297"
+    "1246106005529911297",
+    "1639539876998643713"
   ],
   "log": [
     {
@@ -1652,6 +1653,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dg8DEusQdDJ/",
       "story": "https://www.instagram.com/stories/bala24gr/4052127780216412330",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-15 11:00",
+      "source_id": "1639539876998643713",
+      "source_title": "@1980sHeaven: On this day in 1981 Scotland and Northern Ireland met in a World Cup qualifier at Hampden Park.  It ended 1-1 after goal",
+      "title": "⚽ Σκωτία-Βόρεια Ιρλανδία 1-1: Οι στιγμές του 1981 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/WUeBdv7zN5w",
+      "yt_id": "WUeBdv7zN5w",
+      "yt_uploaded": "2026-12-15T09:00:23.739539+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dg9qDddB9Ho/",
+      "story": "https://www.instagram.com/stories/bala24gr/4052580685549258706",
       "errors": []
     }
   ]
