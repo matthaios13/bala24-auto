@@ -112,7 +112,8 @@
     "2119503027065217185",
     "2116155363976499225",
     "2083533574628691969",
-    "2118428385315631511"
+    "2118428385315631511",
+    "2119354550071222653"
   ],
   "log": [
     {
@@ -1725,9 +1726,23 @@
       "youtube": "https://youtube.com/shorts/ZNJ4m92MoYU",
       "yt_id": "ZNJ4m92MoYU",
       "yt_uploaded": "2026-12-16T13:00:36.865151+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhAqV5OCYyS/",
       "story": "https://www.instagram.com/stories/bala24gr/4053426399040939322",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-16 20:00",
+      "source_id": "2119354550071222653",
+      "source_title": "@FootballRemind: #OnThisDay 1993 Newcastle travelled to Oldham, and were 1-0 down at half time.  Step forward Andy Cole and Peter Beardsl",
+      "title": "🔥 Νιούκαστλ-Όλνταμ 1993: Οι γκολάρες Κόλ και Μπίρντσλεϊ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/aqO9kxGE6Uo",
+      "yt_id": "aqO9kxGE6Uo",
+      "yt_uploaded": "2026-12-16T18:00:27.894419+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhBMqGuh0Ts/",
+      "story": "https://www.instagram.com/stories/bala24gr/4053577333566278088",
       "errors": []
     }
   ]
