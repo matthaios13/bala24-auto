@@ -114,7 +114,8 @@
     "2083533574628691969",
     "2118428385315631511",
     "2119354550071222653",
-    "1988952982516650079"
+    "1988952982516650079",
+    "2038313739657564501"
   ],
   "log": [
     {
@@ -1755,9 +1756,23 @@
       "youtube": "https://youtube.com/shorts/oWjgnqBzMYY",
       "yt_id": "oWjgnqBzMYY",
       "yt_uploaded": "2026-12-17T09:00:30.821634+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhCzvdwpGX9/",
       "story": "https://www.instagram.com/stories/bala24gr/4054030490950632574",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-17 15:00",
+      "source_id": "2038313739657564501",
+      "source_title": "@90sPlayers: Dennis Bergkamp had a super human first touch https://t.co/FtkmHw0Pzk",
+      "title": "🔥 Η υπεράνθρωπη πρώτη αγγιξίμα του Μπέργκαμπ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/bbtOgZVsDDU",
+      "yt_id": "bbtOgZVsDDU",
+      "yt_uploaded": "2026-12-17T13:00:29.366369+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhDPH9et5Dk/",
+      "story": "https://www.instagram.com/stories/bala24gr/4054151216542439973",
       "errors": []
     }
   ]
