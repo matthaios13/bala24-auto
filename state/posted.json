@@ -113,7 +113,8 @@
     "2116155363976499225",
     "2083533574628691969",
     "2118428385315631511",
-    "2119354550071222653"
+    "2119354550071222653",
+    "1988952982516650079"
   ],
   "log": [
     {
@@ -1743,6 +1744,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhBMqGuh0Ts/",
       "story": "https://www.instagram.com/stories/bala24gr/4053577333566278088",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-17 11:00",
+      "source_id": "1988952982516650079",
+      "source_title": "@Crap90sFootball: Smoothly done.  #BarnetFC #Crap90sFootball  https://t.co/zKEMNAGbvN",
+      "title": "⚽ Ομαλή εκτέλεση από τη Μπάρνετ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/oWjgnqBzMYY",
+      "yt_id": "oWjgnqBzMYY",
+      "yt_uploaded": "2026-12-17T09:00:30.821634+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhCzvdwpGX9/",
+      "story": "https://www.instagram.com/stories/bala24gr/4054030490950632574",
       "errors": []
     }
   ]
