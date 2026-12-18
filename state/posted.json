@@ -116,7 +116,8 @@
     "2119354550071222653",
     "1988952982516650079",
     "2038313739657564501",
-    "2118597378135466478"
+    "2118597378135466478",
+    "2047777687477878898"
   ],
   "log": [
     {
@@ -1789,6 +1790,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhDylooSizg/",
       "story": "https://www.instagram.com/stories/bala24gr/4054307412017448784",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-18 11:00",
+      "source_id": "2047777687477878898",
+      "source_title": "@FACupWembley: Happy 64th birthday to former #NottinghamForest player Stuart Pearce.  Pearce played for #Forest in their defeat to #Spu",
+      "title": "⚽ Το γκολ του Στιούαρτ Περς κόντρα στη Σπουρς στο ΦΑ Κουπ 1991 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Scp_1g0uK0A",
+      "yt_id": "Scp_1g0uK0A",
+      "yt_uploaded": "2026-12-18T09:00:27.258153+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhFYckQyFuZ/",
+      "story": "https://www.instagram.com/stories/bala24gr/4054754997943217081",
       "errors": []
     }
   ]
