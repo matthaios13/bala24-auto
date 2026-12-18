@@ -118,7 +118,8 @@
     "2038313739657564501",
     "2118597378135466478",
     "2047777687477878898",
-    "2119792127681159346"
+    "2119792127681159346",
+    "2119261304418426903"
   ],
   "log": [
     {
@@ -1819,6 +1820,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhF1DgEBaCg/",
       "story": "https://www.instagram.com/stories/bala24gr/4054881001603014646",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-18 20:00",
+      "source_id": "2119261304418426903",
+      "source_title": "@FootyTimeless: Aaron Lennon. 🏴󠁧󠁢󠁥󠁮󠁧󠁿🔥 https://t.co/ExfdcgoRVb",
+      "title": "🔥 Ο Άρον Λένον και οι θρυλικές του στιγμές στο ποδόσφαιρο #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/yWQuEaRQJNs",
+      "yt_id": "yWQuEaRQJNs",
+      "yt_uploaded": "2026-12-18T18:00:32.866841+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhGWQPquC-w/",
+      "story": "https://www.instagram.com/stories/bala24gr/4055026931950104304",
       "errors": []
     }
   ]
