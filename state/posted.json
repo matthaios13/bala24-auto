@@ -117,7 +117,8 @@
     "1988952982516650079",
     "2038313739657564501",
     "2118597378135466478",
-    "2047777687477878898"
+    "2047777687477878898",
+    "2119792127681159346"
   ],
   "log": [
     {
@@ -1801,9 +1802,23 @@
       "youtube": "https://youtube.com/shorts/Scp_1g0uK0A",
       "yt_id": "Scp_1g0uK0A",
       "yt_uploaded": "2026-12-18T09:00:27.258153+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhFYckQyFuZ/",
       "story": "https://www.instagram.com/stories/bala24gr/4054754997943217081",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-18 15:00",
+      "source_id": "2119792127681159346",
+      "source_title": "@90sfootball: Johan Cruyff teaching Stoichkov how to a skipping rope in 1992. https://t.co/06ShBpdT8A",
+      "title": "🎥 Ο Κρουϊφ διδάσκει το σχοινί στο Στοϊτσκοφ το 1992 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/on7e75yiK2U",
+      "yt_id": "on7e75yiK2U",
+      "yt_uploaded": "2026-12-18T13:10:27.118824+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhF1DgEBaCg/",
+      "story": "https://www.instagram.com/stories/bala24gr/4054881001603014646",
       "errors": []
     }
   ]
