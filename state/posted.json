@@ -120,7 +120,8 @@
     "2047777687477878898",
     "2119792127681159346",
     "2119261304418426903",
-    "2119943120062218242"
+    "2119943120062218242",
+    "2120004018285986092"
   ],
   "log": [
     {
@@ -1846,9 +1847,23 @@
       "youtube": "https://youtube.com/shorts/nIur11U4Ik0",
       "yt_id": "nIur11U4Ik0",
       "yt_uploaded": "2026-12-19T09:00:22.869641+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhH9O0IOT1B/",
       "story": "https://www.instagram.com/stories/bala24gr/4055480253696872364",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-19 15:00",
+      "source_id": "2120004018285986092",
+      "source_title": "@eurofootcom: 🇨🇮🚀 When Wilfried Zaha scored this brilliant goal against Brighton! Today, he turns 34. ✨   https://t.co/xUw0pyKv7O",
+      "title": "⚽ Τι γκολ ήταν αυτό του Ζαχά απέναντι στη Μπράιτον; #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/V-WVYnwI21g",
+      "yt_id": "V-WVYnwI21g",
+      "yt_uploaded": "2026-12-19T13:00:30.065472+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhIYupLhmao/",
+      "story": "https://www.instagram.com/stories/bala24gr/4055600686373816652",
       "errors": []
     }
   ]
