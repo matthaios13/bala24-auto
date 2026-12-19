@@ -119,7 +119,8 @@
     "2118597378135466478",
     "2047777687477878898",
     "2119792127681159346",
-    "2119261304418426903"
+    "2119261304418426903",
+    "2119943120062218242"
   ],
   "log": [
     {
@@ -1834,6 +1835,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhGWQPquC-w/",
       "story": "https://www.instagram.com/stories/bala24gr/4055026931950104304",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-19 11:00",
+      "source_id": "2119943120062218242",
+      "source_title": "@futnostalgico: Neymar vs Barcelona no Mundial de Clubes em 2011.  O craque do Santos tentou bater de frente contra um dos melhores time",
+      "title": "⚽ Ο Νεϊμάρ με τη φανέλα του Σάντος απέναντι στη Μπαρτσελόνα το 2011 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/nIur11U4Ik0",
+      "yt_id": "nIur11U4Ik0",
+      "yt_uploaded": "2026-12-19T09:00:22.869641+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhH9O0IOT1B/",
+      "story": "https://www.instagram.com/stories/bala24gr/4055480253696872364",
       "errors": []
     }
   ]
