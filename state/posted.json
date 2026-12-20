@@ -122,7 +122,8 @@
     "2119261304418426903",
     "2119943120062218242",
     "2120004018285986092",
-    "2119503447158366257"
+    "2119503447158366257",
+    "2118607863702605941"
   ],
   "log": [
     {
@@ -1880,6 +1881,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhI7FL-Bqew/",
       "story": "https://www.instagram.com/stories/bala24gr/4055751765822540099",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-20 11:00",
+      "source_id": "2118607863702605941",
+      "source_title": "@Cantona_Collars: 40 Years Ago Today:  A 44 year old Scotsman by the name of Alex Ferguson walked into Old Trafford and began writing the ",
+      "title": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 40 χρόνια από την άφιξη του Φέργκιουσον στο Όλντ Τράφορντ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/lCGmOQ4Qtrk",
+      "yt_id": "lCGmOQ4Qtrk",
+      "yt_uploaded": "2026-12-20T09:00:41.285402+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhKiIJNA-2y/",
+      "story": "https://www.instagram.com/stories/bala24gr/4056205187068210417",
       "errors": []
     }
   ]
