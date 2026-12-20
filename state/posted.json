@@ -124,7 +124,8 @@
     "2120004018285986092",
     "2119503447158366257",
     "2118607863702605941",
-    "1907132984655790280"
+    "1907132984655790280",
+    "1638089026233069569"
   ],
   "log": [
     {
@@ -1911,6 +1912,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhK9iHhCRVq/",
       "story": "https://www.instagram.com/stories/bala24gr/4056325809013823151",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-20 20:00",
+      "source_id": "1638089026233069569",
+      "source_title": "@1980sHeaven: A round-up of the day’s football news from the First and Second Division on this day in 1981.  Includes action from the ",
+      "title": "📰 Τι συνέβη στο αγγλικό ποδόσφαιρο αυτή την ημέρα το 1981; #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/9rgYMHH42F8",
+      "yt_id": "9rgYMHH42F8",
+      "yt_uploaded": "2026-12-20T18:10:22.499050+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhLg-JGKCiW/",
+      "story": "https://www.instagram.com/stories/bala24gr/4056481577617340434",
       "errors": []
     }
   ]
