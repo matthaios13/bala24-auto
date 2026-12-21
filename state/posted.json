@@ -125,7 +125,8 @@
     "2119503447158366257",
     "2118607863702605941",
     "1907132984655790280",
-    "1638089026233069569"
+    "1638089026233069569",
+    "2119479995726758218"
   ],
   "log": [
     {
@@ -1926,6 +1927,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhLg-JGKCiW/",
       "story": "https://www.instagram.com/stories/bala24gr/4056481577617340434",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-21 11:00",
+      "source_id": "2119479995726758218",
+      "source_title": "@1968Tv: BBC Sportsnight  May 1971 European Championship Qualifier  England 5-0 Malta Commentator David Coleman  #England https:/",
+      "title": "📺 Αγγλία 5-0 Μάλτα: Η εκπομπή Sportsnight του 1971 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/FqxE2hQRaK0",
+      "yt_id": "FqxE2hQRaK0",
+      "yt_uploaded": "2026-12-21T09:00:48.905344+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhNG4I4Au4R/",
+      "story": "https://www.instagram.com/stories/bala24gr/4056929851234484550",
       "errors": []
     }
   ]
