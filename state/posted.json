@@ -126,7 +126,8 @@
     "2118607863702605941",
     "1907132984655790280",
     "1638089026233069569",
-    "2119479995726758218"
+    "2119479995726758218",
+    "2115786980735025566"
   ],
   "log": [
     {
@@ -1938,9 +1939,23 @@
       "youtube": "https://youtube.com/shorts/FqxE2hQRaK0",
       "yt_id": "FqxE2hQRaK0",
       "yt_uploaded": "2026-12-21T09:00:48.905344+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhNG4I4Au4R/",
       "story": "https://www.instagram.com/stories/bala24gr/4056929851234484550",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-21 15:00",
+      "source_id": "2115786980735025566",
+      "source_title": "@golsdcopa: Holanda vs Brasil, 2010. https://t.co/gupo1D0Ue4",
+      "title": "⚽ Ολλανδία - Βραζιλία, 2010 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ZRSfaNb4xhM",
+      "yt_id": "ZRSfaNb4xhM",
+      "yt_uploaded": "2026-12-21T13:03:47.719893+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhNixVrTK2c/",
+      "story": "https://www.instagram.com/stories/bala24gr/4057052409799107859",
       "errors": []
     }
   ]
