@@ -129,7 +129,8 @@
     "2119479995726758218",
     "2115786980735025566",
     "2083433393115586589",
-    "2118322688880001452"
+    "2118322688880001452",
+    "2119354461747597614"
   ],
   "log": [
     {
@@ -1984,9 +1985,23 @@
       "youtube": "https://youtube.com/shorts/It0VFrOhPEs",
       "yt_id": "It0VFrOhPEs",
       "yt_uploaded": "2026-12-22T09:00:31.317947+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhProh4ShwW/",
       "story": "https://www.instagram.com/stories/bala24gr/4057654625254527838",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-22 15:00",
+      "source_id": "2119354461747597614",
+      "source_title": "@FootballRemind: #OnThisDay 1997 Dion Dublin spotted an opportunity to steal the ball from Shay Given, to score the cheekiest of goals fo",
+      "title": "⚽️ Το αστείο γκολ του Ντιούλιν απέναντι στη Νιούκαστλ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/fJYndBXhZmg",
+      "yt_id": "fJYndBXhZmg",
+      "yt_uploaded": "2026-12-22T13:00:30.211578+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhQHGMchtbZ/",
+      "story": "https://www.instagram.com/stories/bala24gr/4057774995815044530",
       "errors": []
     }
   ]
