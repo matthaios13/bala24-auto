@@ -130,7 +130,8 @@
     "2115786980735025566",
     "2083433393115586589",
     "2118322688880001452",
-    "2119354461747597614"
+    "2119354461747597614",
+    "2038266931325935717"
   ],
   "log": [
     {
@@ -2002,6 +2003,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhQHGMchtbZ/",
       "story": "https://www.instagram.com/stories/bala24gr/4057774995815044530",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-22 20:00",
+      "source_id": "2038266931325935717",
+      "source_title": "@90sPlayers: Maradona against Greece in the 1994 World Cup 🤯🇦🇷 https://t.co/Q5D2wbfmeA",
+      "title": "🤯 Ο Μαραντόνα απέναντι στην Ελλάδα στο Μουντιάλ 1994 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/o5GpWan4Bak",
+      "yt_id": "o5GpWan4Bak",
+      "yt_uploaded": "2026-12-22T18:00:46.490431+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhQpdZhhCYa/",
+      "story": "https://www.instagram.com/stories/bala24gr/4057926140873400275",
       "errors": []
     }
   ]
