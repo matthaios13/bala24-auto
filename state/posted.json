@@ -133,7 +133,8 @@
     "2119354461747597614",
     "2038266931325935717",
     "2118237897803587621",
-    "2118236881444040747"
+    "2118236881444040747",
+    "2119761938401943738"
   ],
   "log": [
     {
@@ -2047,6 +2048,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhSr5RgvPcj/",
       "story": "https://www.instagram.com/stories/bala24gr/4058499897144659916",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 20:00",
+      "source_id": "2119761938401943738",
+      "source_title": "@90sfootball: This Romario goal 🤩 https://t.co/Bnc5aj0LHZ",
+      "title": "🤩 Το γκολ του Ρομαρίιο #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/J1uDGXShtto",
+      "yt_id": "J1uDGXShtto",
+      "yt_uploaded": "2026-12-23T18:00:32.956248+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhTOOwYq_dS/",
+      "story": "https://www.instagram.com/stories/bala24gr/4058650609299942804",
       "errors": []
     }
   ]
