@@ -132,7 +132,8 @@
     "2118322688880001452",
     "2119354461747597614",
     "2038266931325935717",
-    "2118237897803587621"
+    "2118237897803587621",
+    "2118236881444040747"
   ],
   "log": [
     {
@@ -2029,9 +2030,23 @@
       "youtube": "https://youtube.com/shorts/6x9_ozNXLXw",
       "yt_id": "6x9_ozNXLXw",
       "yt_uploaded": "2026-12-23T09:00:40.399282+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhSQcf-Oa2I/",
       "story": "https://www.instagram.com/stories/bala24gr/4058378974167562846",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 15:00",
+      "source_id": "2118236881444040747",
+      "source_title": "@stusfootyflash: 37 years ago today, David Platt announced himself to the nation live on ITV, with a terrific brace in Aston Villa’s 6-2 ",
+      "title": "⚽ Ο Ντέιβιντ Πλάτ και το διπλό που τον έκανε γνωστό #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/xghgci9pLDw",
+      "yt_id": "xghgci9pLDw",
+      "yt_uploaded": "2026-12-23T13:00:31.869704+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhSr5RgvPcj/",
+      "story": "https://www.instagram.com/stories/bala24gr/4058499897144659916",
       "errors": []
     }
   ]
