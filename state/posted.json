@@ -131,7 +131,8 @@
     "2083433393115586589",
     "2118322688880001452",
     "2119354461747597614",
-    "2038266931325935717"
+    "2038266931325935717",
+    "2118237897803587621"
   ],
   "log": [
     {
@@ -2017,6 +2018,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhQpdZhhCYa/",
       "story": "https://www.instagram.com/stories/bala24gr/4057926140873400275",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-23 11:00",
+      "source_id": "2118237897803587621",
+      "source_title": "@80s90sfootball: #OnThisDay in 1997  Valeriy Lobanovskyi's Dynamo Kyiv side thrashed Barcelona 4-0 at the Nou Camp  Andriy Shevchenko &am",
+      "title": "🔥 Το 4-0 της Δυναμό Κιέβου στη Μπαρτσελόνα με τρελός του Σεβτσένκο #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/6x9_ozNXLXw",
+      "yt_id": "6x9_ozNXLXw",
+      "yt_uploaded": "2026-12-23T09:00:40.399282+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhSQcf-Oa2I/",
+      "story": "https://www.instagram.com/stories/bala24gr/4058378974167562846",
       "errors": []
     }
   ]
