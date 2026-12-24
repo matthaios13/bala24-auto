@@ -135,7 +135,8 @@
     "2118237897803587621",
     "2118236881444040747",
     "2119761938401943738",
-    "2119261196360864069"
+    "2119261196360864069",
+    "2119928021088153823"
   ],
   "log": [
     {
@@ -2074,9 +2075,23 @@
       "youtube": "https://youtube.com/shorts/fiXjQ--MW4c",
       "yt_id": "fiXjQ--MW4c",
       "yt_uploaded": "2026-12-24T09:00:36.131945+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhU1OxApKh8/",
       "story": "https://www.instagram.com/stories/bala24gr/4059103667390701600",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-24 15:00",
+      "source_id": "2119928021088153823",
+      "source_title": "@futnostalgico: Olha o goleiro Fernando Henrique 😂  Nostálgico!  https://t.co/EiBywkahD9",
+      "title": "🧤 Ο Φερνάντο Ενρίκε και οι θρυλικές του εμφανίσεις #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/1Mm1L2dfynw",
+      "yt_id": "1Mm1L2dfynw",
+      "yt_uploaded": "2026-12-24T13:00:43.827825+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhVQwO2MPbV/",
+      "story": "https://www.instagram.com/stories/bala24gr/4059224668321498860",
       "errors": []
     }
   ]
