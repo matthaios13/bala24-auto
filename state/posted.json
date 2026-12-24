@@ -136,7 +136,8 @@
     "2118236881444040747",
     "2119761938401943738",
     "2119261196360864069",
-    "2119928021088153823"
+    "2119928021088153823",
+    "2119836413105406345"
   ],
   "log": [
     {
@@ -2092,6 +2093,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhVQwO2MPbV/",
       "story": "https://www.instagram.com/stories/bala24gr/4059224668321498860",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-24 20:00",
+      "source_id": "2119836413105406345",
+      "source_title": "@eurofootcom: The streets won't forget Alexander Hleb. 🇧🇾👑 https://t.co/mA7qhzt0vO",
+      "title": "👑 Οι δρόμοι δεν θα ξεχάσουν ποτέ τον Αλεξάντερ Χλέμπ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/JrfByzE16Fw",
+      "yt_id": "JrfByzE16Fw",
+      "yt_uploaded": "2026-12-24T18:00:30.852384+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhVzHkrvW5V/",
+      "story": "https://www.instagram.com/stories/bala24gr/4059376203201935066",
       "errors": []
     }
   ]
