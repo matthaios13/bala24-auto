@@ -138,7 +138,8 @@
     "2119261196360864069",
     "2119928021088153823",
     "2119836413105406345",
-    "2119503245601042800"
+    "2119503245601042800",
+    "1907064686975029331"
   ],
   "log": [
     {
@@ -2119,9 +2120,23 @@
       "youtube": "https://youtube.com/shorts/5QMrH_G_XgU",
       "yt_id": "5QMrH_G_XgU",
       "yt_uploaded": "2026-12-25T09:00:31.852385+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhXaBbXI1b1/",
       "story": "https://www.instagram.com/stories/bala24gr/4059828614172330749",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 15:00",
+      "source_id": "1907064686975029331",
+      "source_title": "@retro_plus: Cuando el árbitro expulsó a dos jugadores del Logroñés por no sacar bien un saque esquina https://t.co/EdWjKt3ABZ",
+      "title": "🚫 Δύο αποβολές στο Λογκρονέσ για λάθος κόρνερ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/yPUpJzmN5rU",
+      "yt_id": "yPUpJzmN5rU",
+      "yt_uploaded": "2026-12-25T13:00:27.530557+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhX1ebINUoH/",
+      "story": "https://www.instagram.com/stories/bala24gr/4059949213239013909",
       "errors": []
     }
   ]
