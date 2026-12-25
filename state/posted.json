@@ -137,7 +137,8 @@
     "2119761938401943738",
     "2119261196360864069",
     "2119928021088153823",
-    "2119836413105406345"
+    "2119836413105406345",
+    "2119503245601042800"
   ],
   "log": [
     {
@@ -2107,6 +2108,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhVzHkrvW5V/",
       "story": "https://www.instagram.com/stories/bala24gr/4059376203201935066",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 11:00",
+      "source_id": "2119503245601042800",
+      "source_title": "@00sFootb4ll: Remember Luis Fabiano at Sevilla? 🔙  https://t.co/DmQSrJFH1B",
+      "title": "🔥 Θυμάστε τον Λουίς Φαμπιάνο με τη φανέλα της Σεβίλλας; #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/5QMrH_G_XgU",
+      "yt_id": "5QMrH_G_XgU",
+      "yt_uploaded": "2026-12-25T09:00:31.852385+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhXaBbXI1b1/",
+      "story": "https://www.instagram.com/stories/bala24gr/4059828614172330749",
       "errors": []
     }
   ]
