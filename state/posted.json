@@ -139,7 +139,8 @@
     "2119928021088153823",
     "2119836413105406345",
     "2119503245601042800",
-    "1907064686975029331"
+    "1907064686975029331",
+    "1637715809832255488"
   ],
   "log": [
     {
@@ -2137,6 +2138,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhX1ebINUoH/",
       "story": "https://www.instagram.com/stories/bala24gr/4059949213239013909",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-25 20:00",
+      "source_id": "1637715809832255488",
+      "source_title": "@1980sHeaven: On this day in 1988 Liverpool missed the chance to set a new record for the longest unbeaten start to a First Division s",
+      "title": "⚽ Το γκολ του Γουέιν Κλάρκ που σκότωσε το ρεκόρ της Λίβερπουλ το 1988 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Q7xcOJ54X5w",
+      "yt_id": "Q7xcOJ54X5w",
+      "yt_uploaded": "2026-12-25T18:00:41.240389+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhYX1dlu1d0/",
+      "story": "https://www.instagram.com/stories/bala24gr/4060100502050960035",
       "errors": []
     }
   ]
