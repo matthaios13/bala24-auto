@@ -140,7 +140,8 @@
     "2119836413105406345",
     "2119503245601042800",
     "1907064686975029331",
-    "1637715809832255488"
+    "1637715809832255488",
+    "2119454025657508136"
   ],
   "log": [
     {
@@ -2152,6 +2153,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhYX1dlu1d0/",
       "story": "https://www.instagram.com/stories/bala24gr/4060100502050960035",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-26 11:00",
+      "source_id": "2119454025657508136",
+      "source_title": "@1968Tv: LWT The Big Match March 1971 Crystal Palace 0-2 Arsenal Commentator Brian Moore #CPFC #Arsenal https://t.co/NWkUU5C0ru",
+      "title": "📺 Το μεγάλο ματς: Κρύσταλ Παλάς 0-2 Άρσεναλ (1971) #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/S1e92uOZKIg",
+      "yt_id": "S1e92uOZKIg",
+      "yt_uploaded": "2026-12-26T09:00:33.065124+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhZ-0ivRGJG/",
+      "story": "https://www.instagram.com/stories/bala24gr/4060553584092592483",
       "errors": []
     }
   ]
