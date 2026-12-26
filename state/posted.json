@@ -141,7 +141,8 @@
     "2119503245601042800",
     "1907064686975029331",
     "1637715809832255488",
-    "2119454025657508136"
+    "2119454025657508136",
+    "2115062204760465606"
   ],
   "log": [
     {
@@ -2164,9 +2165,23 @@
       "youtube": "https://youtube.com/shorts/S1e92uOZKIg",
       "yt_id": "S1e92uOZKIg",
       "yt_uploaded": "2026-12-26T09:00:33.065124+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhZ-0ivRGJG/",
       "story": "https://www.instagram.com/stories/bala24gr/4060553584092592483",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-26 15:00",
+      "source_id": "2115062204760465606",
+      "source_title": "@golsdcopa: Noruega vs Escócia, 1998. https://t.co/heyaX5tdtL",
+      "title": "⚽ Νορβηγία - Σκωτία, 1998 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/vOQQehQF6gc",
+      "yt_id": "vOQQehQF6gc",
+      "yt_uploaded": "2026-12-26T13:00:40.436218+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhaaVUTTXxY/",
+      "story": "https://www.instagram.com/stories/bala24gr/4060674266344224180",
       "errors": []
     }
   ]
