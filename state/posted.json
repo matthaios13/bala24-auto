@@ -144,7 +144,8 @@
     "2119454025657508136",
     "2115062204760465606",
     "2083352425121910849",
-    "2118232091804447007"
+    "2118232091804447007",
+    "2119048426604413419"
   ],
   "log": [
     {
@@ -2212,6 +2213,20 @@
       "errors": [
         "YouTube: 503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/matthaios13/bala24-auto/queue/2118232091804447007.mp4"
       ]
+    },
+    {
+      "slot": "2026-12-27 15:00",
+      "source_id": "2119048426604413419",
+      "source_title": "@FootballRemind: Darren Anderton (@DarrenAnderton) scored this brilliant strike for Tottenham against Leeds in the 1998/99 season.   Love",
+      "title": "🎯 Τι βολέ του Άντερτον κόντρα στη Λίντς το 1999! #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/ndGQnIs-2PQ",
+      "yt_id": "ndGQnIs-2PQ",
+      "yt_uploaded": "2026-12-27T13:00:31.635070+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhc_Er_NeuC/",
+      "story": "https://www.instagram.com/stories/bala24gr/4061398597689106591",
+      "errors": []
     }
   ]
 }
