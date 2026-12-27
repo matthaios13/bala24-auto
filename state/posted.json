@@ -145,7 +145,8 @@
     "2115062204760465606",
     "2083352425121910849",
     "2118232091804447007",
-    "2119048426604413419"
+    "2119048426604413419",
+    "2038228680561103169"
   ],
   "log": [
     {
@@ -2226,6 +2227,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhc_Er_NeuC/",
       "story": "https://www.instagram.com/stories/bala24gr/4061398597689106591",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-27 20:00",
+      "source_id": "2038228680561103169",
+      "source_title": "@90sPlayers: Rui Costa 😍 https://t.co/NQOHBxQJtt",
+      "title": "🔥 Ο Ρουί Κόστα σε ρετρό βίντεο #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/9MnYBtNaTvo",
+      "yt_id": "9MnYBtNaTvo",
+      "yt_uploaded": "2026-12-27T18:00:29.616132+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhdhd88hTVe/",
+      "story": "https://www.instagram.com/stories/bala24gr/4061550585074924523",
       "errors": []
     }
   ]
