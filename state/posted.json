@@ -147,7 +147,8 @@
     "2118232091804447007",
     "2119048426604413419",
     "2038228680561103169",
-    "2118069027125768426"
+    "2118069027125768426",
+    "2047628691031695739"
   ],
   "log": [
     {
@@ -2253,9 +2254,23 @@
       "youtube": "https://youtube.com/shorts/cBF41reDuVk",
       "yt_id": "cBF41reDuVk",
       "yt_uploaded": "2026-12-28T09:00:37.783764+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhfIaoqhlXX/",
       "story": "https://www.instagram.com/stories/bala24gr/4062002829589388542",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-28 15:00",
+      "source_id": "2047628691031695739",
+      "source_title": "@FACupWembley: Happy 81st birthday to #LeedsUnited legend Mick Jones.  Jones played in 3 #FACup finals for #LUFC.  He lost in 1970 (he ",
+      "title": "⚽ Το γκολ του Μικ Τζόουνς απέναντι στη Τσέλσι στο Κύπελλο Αγγλίας #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/YbM34ggjCzw",
+      "yt_id": "YbM34ggjCzw",
+      "yt_uploaded": "2026-12-28T13:00:31.404028+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhfj3WrtDPY/",
+      "story": "https://www.instagram.com/stories/bala24gr/4062123480466921160",
       "errors": []
     }
   ]
