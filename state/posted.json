@@ -148,7 +148,8 @@
     "2119048426604413419",
     "2038228680561103169",
     "2118069027125768426",
-    "2047628691031695739"
+    "2047628691031695739",
+    "2117874498577821961"
   ],
   "log": [
     {
@@ -2268,9 +2269,23 @@
       "youtube": "https://youtube.com/shorts/YbM34ggjCzw",
       "yt_id": "YbM34ggjCzw",
       "yt_uploaded": "2026-12-28T13:00:31.404028+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhfj3WrtDPY/",
       "story": "https://www.instagram.com/stories/bala24gr/4062123480466921160",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-28 20:00",
+      "source_id": "2117874498577821961",
+      "source_title": "@stusfootyflash: It’s 29 years to the day since this glorious bit of Jonathan Pearce commentary at Villa Park.  Here in the UEFA Cup, Ath",
+      "title": "⚽ Το γκολ του Τέιλορ από λάθος του τερματοφύλακα στη Βίλα Παρκ #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/Ee4YbVt_opA",
+      "yt_id": "Ee4YbVt_opA",
+      "yt_uploaded": "2026-12-28T18:02:26.456484+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhgGemjzQ3c/",
+      "story": "https://www.instagram.com/stories/bala24gr/4062276051876053254",
       "errors": []
     }
   ]
