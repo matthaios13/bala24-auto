@@ -146,7 +146,8 @@
     "2083352425121910849",
     "2118232091804447007",
     "2119048426604413419",
-    "2038228680561103169"
+    "2038228680561103169",
+    "2118069027125768426"
   ],
   "log": [
     {
@@ -2241,6 +2242,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/Dhdhd88hTVe/",
       "story": "https://www.instagram.com/stories/bala24gr/4061550585074924523",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-28 11:00",
+      "source_id": "2118069027125768426",
+      "source_title": "@80s90sfootball: This evening back in 1992   Rangers beat Leeds United 2-1 at Elland Road to progress to the Champions League Group Stage",
+      "title": "🔥 Ρέιντζερς-Λιντς 2-1: Η «Μάχη της Βρετανίας» το 1992 #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/cBF41reDuVk",
+      "yt_id": "cBF41reDuVk",
+      "yt_uploaded": "2026-12-28T09:00:37.783764+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhfIaoqhlXX/",
+      "story": "https://www.instagram.com/stories/bala24gr/4062002829589388542",
       "errors": []
     }
   ]
