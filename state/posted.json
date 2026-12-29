@@ -150,7 +150,8 @@
     "2118069027125768426",
     "2047628691031695739",
     "2117874498577821961",
-    "2118989588974956749"
+    "2118989588974956749",
+    "2119827605285441969"
   ],
   "log": [
     {
@@ -2298,9 +2299,23 @@
       "youtube": "https://youtube.com/shorts/SIC4b8WmFTk",
       "yt_id": "SIC4b8WmFTk",
       "yt_uploaded": "2026-12-29T09:10:23.692042+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhhuUzuBcEC/",
       "story": "https://www.instagram.com/stories/bala24gr/4062732427411172507",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-29 15:00",
+      "source_id": "2119827605285441969",
+      "source_title": "@eurofootcom: 🇫🇷💎 In 2020, Michel Adopo (26) was on loan in the 3rd division of Italian football... now he is scoring winning goals in",
+      "title": "🔥 Ο Μισέλ Αδόπο και το νικητήριο γκολ του στη Serie A #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/7gOSPqoG3WQ",
+      "yt_id": "7gOSPqoG3WQ",
+      "yt_uploaded": "2026-12-29T13:00:31.442906+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhiIqWzBHp0/",
+      "story": "https://www.instagram.com/stories/bala24gr/4062848544984711895",
       "errors": []
     }
   ]
