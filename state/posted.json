@@ -151,7 +151,8 @@
     "2047628691031695739",
     "2117874498577821961",
     "2118989588974956749",
-    "2119827605285441969"
+    "2119827605285441969",
+    "2119071797840617734"
   ],
   "log": [
     {
@@ -2316,6 +2317,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhiIqWzBHp0/",
       "story": "https://www.instagram.com/stories/bala24gr/4062848544984711895",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-29 20:00",
+      "source_id": "2119071797840617734",
+      "source_title": "@00sFootb4ll: Gerrard - -- &gt; Torres - - - &gt; Goal ⚽  https://t.co/yWPVPQx80H",
+      "title": "⚽ Γκέραρντ - Τόρες: Η συνεργασία που έγραψε ιστορία #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/yJ6aLFMHmAc",
+      "yt_id": "yJ6aLFMHmAc",
+      "yt_uploaded": "2026-12-29T18:00:27.540120+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhiq_b7huX6/",
+      "story": "https://www.instagram.com/stories/bala24gr/4062999394151442114",
       "errors": []
     }
   ]
