@@ -154,7 +154,8 @@
     "2119827605285441969",
     "2119071797840617734",
     "2114458236547957230",
-    "1637361960483168257"
+    "1637361960483168257",
+    "2119447599606530210"
   ],
   "log": [
     {
@@ -2363,6 +2364,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhktdnfqjFz/",
       "story": "https://www.instagram.com/stories/bala24gr/4063573276291619991",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-30 20:00",
+      "source_id": "2119447599606530210",
+      "source_title": "@1968Tv: Yorkshire TV ‘Football’ January 1971 FA Cup 4th Round  York City 3-3 Southampton  Commentator Keith Macklin #YCFC #tSain",
+      "title": "📺 Ρετρό: Γιόρκ Σίτι 3-3 Σάουθแฮมπτον στο Κύπελλο Αγγλίας (1971) #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/VyJynPa0vsc",
+      "yt_id": "VyJynPa0vsc",
+      "yt_uploaded": "2026-12-30T18:00:48.532156+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhlP0y5hEfC/",
+      "story": "https://www.instagram.com/stories/bala24gr/4063724502602234029",
       "errors": []
     }
   ]
