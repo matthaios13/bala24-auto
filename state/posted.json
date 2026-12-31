@@ -157,7 +157,8 @@
     "1637361960483168257",
     "2119447599606530210",
     "2114337429708513406",
-    "2083342503621566590"
+    "2083342503621566590",
+    "2118065997395468407"
   ],
   "log": [
     {
@@ -2410,6 +2411,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhnSR-KhPzh/",
       "story": "https://www.instagram.com/stories/bala24gr/4064297856628322394",
+      "errors": []
+    },
+    {
+      "slot": "2026-12-31 20:00",
+      "source_id": "2118065997395468407",
+      "source_title": "@retrofootballnw: European nights  The UEFA Cup Quarter-Final 1st leg between @dundeeunitedfc and Barcelona in 1987.  Kevin Gallacher's ve",
+      "title": "⚽ Το νωρίς γκολ του Γκάλαχερ στη Νταντί κόντρα στη Μπαρτσελόνα #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/I93yV-lXTZ0",
+      "yt_id": "I93yV-lXTZ0",
+      "yt_uploaded": "2026-12-31T18:00:42.452282+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhn0m5kzIwK/",
+      "story": "https://www.instagram.com/stories/bala24gr/4064449227387029179",
       "errors": []
     }
   ]
