@@ -159,7 +159,8 @@
     "2114337429708513406",
     "2083342503621566590",
     "2118065997395468407",
-    "2118649593391120650"
+    "2118649593391120650",
+    "2037963934603579395"
   ],
   "log": [
     {
@@ -2437,9 +2438,23 @@
       "youtube": "https://youtube.com/shorts/slBaxBsHNWM",
       "yt_id": "slBaxBsHNWM",
       "yt_uploaded": "2027-01-01T09:00:22.521796+00:00",
-      "yt_state": "pending",
+      "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhpbkE5xzYB/",
       "story": "https://www.instagram.com/stories/bala24gr/4064901699678007271",
+      "errors": []
+    },
+    {
+      "slot": "2027-01-01 15:00",
+      "source_id": "2037963934603579395",
+      "source_title": "@90sPlayers: The famous Scorpion kick 🦂 https://t.co/6ZPIEnrFD4",
+      "title": "🦂 Το θρυλικό γκολ με σκορπιό που έκανε τα γυαλιά να πέσουν #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/QPanxc3alSc",
+      "yt_id": "QPanxc3alSc",
+      "yt_uploaded": "2027-01-01T13:00:25.071441+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/Dhp3Iazhjog/",
+      "story": "https://www.instagram.com/stories/bala24gr/4065022998351168655",
       "errors": []
     }
   ]
