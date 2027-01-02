@@ -161,7 +161,8 @@
     "2118065997395468407",
     "2118649593391120650",
     "2037963934603579395",
-    "2117877423308255245"
+    "2117877423308255245",
+    "2040534210180473084"
   ],
   "log": [
     {
@@ -2470,6 +2471,20 @@
       "yt_state": "public",
       "instagram": "https://www.instagram.com/reel/DhqZXmchx2z/",
       "story": "https://www.instagram.com/stories/bala24gr/4065173535562210568",
+      "errors": []
+    },
+    {
+      "slot": "2027-01-02 11:00",
+      "source_id": "2040534210180473084",
+      "source_title": "@FACupWembley: Well played #Southampton 👏🏻👏🏻  50 years since their last victory!  Can they do it again?  #FACup #SaintsFC  https://t.co",
+      "title": "🏆 50 χρόνια από την τελευταία νίκη της Σάουθχαμπτον στο Κύπελλο Αγγλίας #bala24 #shorts #football",
+      "ok": true,
+      "youtube": "https://youtube.com/shorts/IPiEQTecmNg",
+      "yt_id": "IPiEQTecmNg",
+      "yt_uploaded": "2027-01-02T09:00:23.451674+00:00",
+      "yt_state": "pending",
+      "instagram": "https://www.instagram.com/reel/DhsAXEeJo0d/",
+      "story": "https://www.instagram.com/stories/bala24gr/4065626557321206397",
       "errors": []
     }
   ]
